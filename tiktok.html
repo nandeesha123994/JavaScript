@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+
+    let board=[
+      ["","",""],
+      ["","",""],
+      ["","",""]
+    ]
+
+    function printboard(){
+      console.log(board[0])
+      console.log(board[1])
+      console.log(board[2])
+
+    }
+  printboard()
+  console.log("---------------------------------")
+
+  function game(player,row,col){
+    if(board[row][col]==""){
+      board[row][col]=player
+      printboard()
+
+    }else{
+      alert("already placed")
+    }
+  }
+  game("X",0,1)
+  game("0",0,1)
+
+   
+
+  </script>
+  
+</body>
+</html>
